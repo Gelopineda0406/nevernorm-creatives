@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gelopineda0406.github.io/nevernorm-creatives/sitemap.xml
